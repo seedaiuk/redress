@@ -4,3 +4,6 @@
 # Python cache
 __pycache__/
 *.pyc
+
+# Profile subfolders are separate git repos (e.g. profiles/md/ -> seedaiuk/md.git)
+profiles/
