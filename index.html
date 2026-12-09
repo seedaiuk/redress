@@ -6,6 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
+	<link rel="manifest" href="pwa/manifest.json">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" fill="#1a3c5a" rx="20.48"/><text x="50%" y="50%" font-size="70.4" text-anchor="middle" dominant-baseline="central">🌿</text></svg>"><link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" fill="#1a3c5a" rx="20.48"/><text x="50%" y="50%" font-size="70.4" text-anchor="middle" dominant-baseline="central">🌿</text></svg>"><link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" fill="#1a3c5a" rx="20.48"/><text x="50%" y="50%" font-size="70.4" text-anchor="middle" dominant-baseline="central">🌿</text></svg>">
 <title>Herbal Zen (Fulham) — OSINT Profile</title>
 <style>
@@ -363,6 +364,10 @@ footer.seedai-footer {
     if (!sessionStorage.getItem('herbalZenRefreshed')) {
         sessionStorage.setItem('herbalZenRefreshed', '1');
         window.location.reload();
+
+<script>
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./pwa/service-worker.js", { scope: "./" });
     }
 </script>
 </body>
